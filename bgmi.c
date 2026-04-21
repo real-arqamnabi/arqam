@@ -134,7 +134,7 @@ int is_expired() {
     struct tm expiry_date = {0};
     time_t now;
     double seconds;
-    expiry_date.tm_year = 2025 - 1900;
+    expiry_date.tm_year = 2027 - 1900;
     expiry_date.tm_mon = 10;
     expiry_date.tm_mday = 10;
 
