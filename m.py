@@ -15,7 +15,7 @@ import pytz
 
 loop = asyncio.get_event_loop()
 
-TOKEN = '7534397071:AAHTn3o52Eh0YVu_syJGEjp86IvkfjU4Dfc'
+TOKEN = '8779334017:AAGpQ9c9c7D-4oMYYVbseUfsiXK73Pb1QAA'
 USER_DATA_FILE = "user_data.json"
 KEYS_FILE = "keys.json"
 MUTED_USERS_FILE = "muted_users.json"
